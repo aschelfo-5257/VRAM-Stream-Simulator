@@ -1,4 +1,12 @@
 cmake_minimum_required(VERSION 3.10)
 project(VRAMStreamSimulator)
+
 set(CMAKE_CXX_STANDARD 17)
-add_executable(output.s main.cpp VRAMCache.cpp)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+include_directories(include)
+
+add_executable(VRAMSimulator
+  src/main.cpp 
+  src/VRAMCache.cpp
+)
