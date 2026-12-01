@@ -6,7 +6,7 @@
 /**
  * @class TextureNode
  * @brief Represents a single game texture asset stored inside the VRAM pool
- * Forms a node within a doubly linked list ordered by access recency.
+ *        Forms a node within a doubly linked list ordered by access recency.
  */
 
 class TextureNode {
