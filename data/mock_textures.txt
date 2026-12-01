@@ -1,1 +1,7 @@
-Sample texture streaming request
+tex_terrain_4k 180
+tex_skybox_hdr 120
+tex_character_skin 150
+tex_terrain_4k 180
+tex_foliage_atlas 200
+tex_water_normal 140
+tex_cinematic_8k 600
