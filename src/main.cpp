@@ -62,7 +62,7 @@ void displayMenu() {
     std::cout << "3. Display Current VRAM Pool Status\n";
     std::cout << "4. Stream Batch File (data/mock_textures.txt)\n";
     std::cout << "5. Run Automated Unit Test Suite\n";
-    std::cout << "6. Exit Simulator\n"
+    std::cout << "6. Exit Simulator\n";
     std::cout << "==========================================\n";
     std::cout << "Enter choice (1-6): ";
 }
