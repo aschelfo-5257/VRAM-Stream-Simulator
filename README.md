@@ -33,7 +33,7 @@ VRAM-Stream-Simulator/
 │   ├── CMakeLists.txt         # C++17 CMake build configuration
 │   └── mock_textures.txt      # Sample texture streaming workload data
 ├── docs/
-│   └── architecture.drawio    # System flowchart and architecture diagrams
+│   └── architecture.md        # System flowchart and architecture diagrams
 ├── include/
 │   ├── TextureNode.h          # Doubly linked list node structure
 │   └── VRAMCache.h            # LRU VRAM cache class declaration
